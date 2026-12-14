@@ -1,0 +1,13 @@
+Create a topic so it will run
+=================================
+D:\kafka-docker>docker exec -it kafka /opt/kafka/bin/kafka-topics.sh --create --topic rider-locations --bootstrap-server localhost:9092 --partitions 1 --replication-factor 1
+
+To open kafka in Integrated Terminal
+=========================================
+D:\kafka-docker>docker exec -it ebb7530002fd /bin/sh
+
+/ $ /opt/kafka/bin/kafka-console-consumer.sh --bootstrap-server localhost:9092 --topic rider-locations --from-beginning
+
+
+{"orderId":"1043","riderId":"07","eventType":"ORDER_PICKED_UP","lat":18.49,"lng":67.8709,"timestamp":"2026-12-14T12:00:00Z"}
+
